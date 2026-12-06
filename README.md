@@ -82,6 +82,7 @@ Curated resources to learn **Spanish**—with extra love for **Latin American** 
 - [Anki](https://apps.ankiweb.net/) (make your own sentence decks)
 - [ClozeMaster](https://www.clozemaster.com/) (contextual cloze practice)
 - [Readlang](https://readlang.com/) (turn web pages into graded vocab with SRS export)
+- [Word Ladder en Español](https://getwordladder.com/es) - Free, ad-free Spanish word ladder puzzle and solver for practicing one-letter vocabulary steps in the browser (no signup).
 
 ## Speaking & Tutors
 - [iTalki](https://www.italki.com/) / [Preply](https://preply.com/) (book LATAM tutors; target Bolivian/Andean accents if desired)
