@@ -77,6 +77,7 @@ Curated resources to learn **Spanish**—with extra love for **Latin American** 
 - [El País — América](https://elpais.com/america/)
 - [El Deber (Bolivia — Santa Cruz)](https://eldeber.com.bo/)
 - [La Razón (Bolivia — La Paz)](https://www.la-razon.com/)
+- [Library of Alexandria – Learn Spanish](https://libraryofalexandria.com/pages/learn-spanish) (classic books to read and listen to in Spanish, side by side with English or another of 25 languages; Easy to Challenging; free preview of every book)
 
 ## Vocabulary & SRS
 - [Anki](https://apps.ankiweb.net/) (make your own sentence decks)
