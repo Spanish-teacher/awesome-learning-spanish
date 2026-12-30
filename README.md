@@ -77,6 +77,7 @@ Curated resources to learn **Spanish**—with extra love for **Latin American** 
 - [El País — América](https://elpais.com/america/)
 - [El Deber (Bolivia — Santa Cruz)](https://eldeber.com.bo/)
 - [La Razón (Bolivia — La Paz)](https://www.la-razon.com/)
+- **[Beeblio](https://beebl.io/)** — reader that generates stories, dialogues, and articles built from words you already know, adds a few new ones each time, and sends saved words to spaced repetition; paste any text to grade or simplify it to your level.
 
 ## Vocabulary & SRS
 - [Anki](https://apps.ankiweb.net/) (make your own sentence decks)
